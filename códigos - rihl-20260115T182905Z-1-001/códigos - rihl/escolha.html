@@ -1,0 +1,51 @@
+<?php session_start(); ?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!DOCTYPE html>
+<style>
+
+
+
+
+.button {
+  display: inline-block;
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+
+
+
+
+
+
+
+.button:hover {
+  background-color: #0056b3;
+}
+</style>
+
+
+
+
+</head>
+<body>
+    <div align = "center">
+        <h1>Seja bem vindo, <?php echo $_SESSION['nome_usuario']; ?>! O que você deseja fazer</h1><br><br>
+        <a href = "cadastro.html" class="button">Cadastrar alguém</a>
+        <a href = "busca.html" class="button">Buscar alguém já cadastrado</a>
+        <a href = "editar.html" class="button">Editar dados de alguém já cadastrado</a>
+    </div>
+</body>
+</html>
